@@ -1,6 +1,8 @@
 # Install one copy
 
-1. Choose a trusted tag from [GitHub Releases](https://github.com/arifhossainrumi/professional-web-engineering-skill/releases). Download the named portable ZIP and SHA256SUMS.txt together. GitHub source archives contain the whole repository.
+The [MIT license](../LICENSE) applies to the original project materials. The v1.2.1 ZIP omits the license file. Keep the copyright and permission notice with copies you redistribute.
+
+1. Open [stable v1.2.1](https://github.com/arifhossainrumi/professional-web-engineering-skill/releases/tag/v1.2.1). Download [professional-web-engineering-v1.2.1.zip](https://github.com/arifhossainrumi/professional-web-engineering-skill/releases/download/v1.2.1/professional-web-engineering-v1.2.1.zip) and [SHA256SUMS.txt](https://github.com/arifhossainrumi/professional-web-engineering-skill/releases/download/v1.2.1/SHA256SUMS.txt) together. GitHub source archives contain the whole repository.
 2. Compare the digest against the matching filename in SHA256SUMS.txt. Stop on mismatch. A matching checksum detects corruption. Verify publisher and tag separately.
 
 | Platform | Run in the download folder |
@@ -15,6 +17,8 @@
 For Antigravity App, IDE, CLI or Codex CLI and IDE, a project install ends at `.agents/skills/professional-web-engineering/SKILL.md`. For Claude Code use `.claude/skills/professional-web-engineering/SKILL.md`. Other clients need their documented parent and access to sibling files.
 
 For ChatGPT open Skills, choose Add and the upload option where available. Supply the verified portable ZIP if accepted by the current uploader. Check included files and visibility before saving. Keep it personal unless sharing is authorized.
+
+The validator checks the files on disk. Python isolated mode (`-I`) prevents it from importing sibling helpers such as `contrast`. Use the documented command in a trusted environment where local imports are permitted.
 
 ## Verify and recover
 
