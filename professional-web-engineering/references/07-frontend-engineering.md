@@ -1,0 +1,13 @@
+# 07 · Build the thin working slice
+Sources [REACT] [NEXT] [RESP] [APG] [SWE].
+
+- Inspect layout ownership, rendering mode, design primitives, selectors, data fetching and error boundaries. Match folder conventions. Group feature UI, validation and focused tests near their owner. Promote a shared component when behavior and semantics actually match. Keep domain decisions testable apart from rendering.
+- Deliver semantic HTML and usable primary content early. Choose static, server, streaming or client rendering per freshness, privacy, discoverability and interaction. Hydrate only interactive boundaries where supported. Avoid browser-only reads during server render and time, random or locale-dependent markup mismatches.
+- Assign one owner to each state. Use the URL for shareable filters and paging, server for permissions and monetary truth, local state for transient disclosure. Derive totals from authoritative inputs. Avoid competing stores, duplicated derived values or effects that mirror state. Preserve useful back navigation and scroll.
+- Model async interaction explicitly. For search, cancel or ignore stale responses and ensure the latest query wins. For writes, show pending, prevent duplicate UI submissions, enforce server-side deduplication where needed and reconcile failures. Optimistic updates require a reversible operation and visible rollback. For unknown outcomes show status reconciliation.
+- Build the default, pending, partial, empty, offline/error, success and denied cases as relevant. Reserve dimensions without an endless skeleton. Focus an actionable error or announce it without stealing focus during typing. Revoke temporary URLs, release subscriptions and clean up timers on exit.
+- Load the smallest dependency that meets the behavior and accessibility need. Check bundle impact, version support, license and existing alternatives. Preserve keyboard and pointer semantics. Use real links for destinations and buttons for actions. Make every displayed control work, or remove it. For demos explicitly isolate simulated actions from live destinations.
+
+Acceptance example: change filter twice on a slow connection, return from detail, then clear filters. Assert the displayed collection matches the URL, a late response cannot replace it, back restores context and focus is reachable.
+
+On navigation update title and manage focus without disrupting back restoration. Provide route-level recovery and preserve safe input. Prefer progressive form submission when practical. Offline, block uncertain writes or queue only with explicit consent, durable identity, expiry and visible replay status. Never silently replay a payment.

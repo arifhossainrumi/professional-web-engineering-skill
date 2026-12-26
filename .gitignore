@@ -1,0 +1,13 @@
+*.zip
+*.log
+*.pem
+*.key
+.env*
+__pycache__/
+*.pyc
+node_modules/
+dist/
+private/
+verification/
+.DS_Store
+Thumbs.db
